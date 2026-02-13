@@ -1,0 +1,73 @@
+@media (max-width: 768px) {
+  /* Navbar */
+  .nav-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .nav-menu {
+    width: 100%;
+    flex-direction: column;
+  }
+  .nav-menu li a {
+    width: 100%;
+    text-align: center;
+    padding: 6px;
+  }
+  /* Section title */
+  .banner-header {
+    padding-top: 150px; 
+  }
+  .banner-header-text {
+    width: 80%;
+  }
+  .banner-title {
+    font-size: 2em;
+  }
+  /* Portfolio */
+  .portfolio .portfolio-nav {
+    display: none;
+  }
+  .card-projects {
+    display: grid; 
+    grid-template-columns: repeat(1, 1fr); /
+    gap: 20px; 
+  }
+  /* Contact */
+  .card-info {
+    display: grid; 
+    grid-template-columns: repeat(1, 1fr); 
+    text-align: center;
+  }
+  .form-map {
+    margin: 30px;
+    display: grid; 
+    grid-template-columns: repeat(1, 1fr); 
+    gap: 20px;
+  }
+  /* Single Project */
+  .single-project .description h4 {
+    font-size: 1em;
+  }
+  .single-project-info {
+    grid-template-rows: auto auto auto; 
+    grid-template-columns: 1fr;
+  }
+  .single-project-details {
+    text-align: center;
+  }
+  /* About */
+  .skills {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .about iframe {
+    width: 100%;
+  }
+  .main-footer {
+    height: auto;
+    padding: 20px 0;
+  }
+  .main-footer .container {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
